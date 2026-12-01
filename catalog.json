@@ -1,0 +1,17 @@
+{
+  "defaultPriceToman": 50000,
+  "paymentUrl": "https://cafebazaar.ir/...",
+  "packages": [
+    {
+      "id": "ar_conv_700",
+      "name": "عربی مکالمه کامل",
+      "flag": "🇸🇦",
+      "dir": "rtl",
+      "tts": "ar-SA",
+      "totalWords": 700,
+      "freeLimit": 100,
+      "priceToman": 50000,
+      "fileUrl": "lessons/arabic_700.json"
+    }
+  ]
+}
