@@ -1,10 +1,36 @@
 {
   "rotateSeconds": 15,
-  "description": "فایل مدیریت تبلیغات پویا در اپلیکیشن جعبه حافظه (قابلیت افزودن چند تبلیغ و چرخش خودکار)",
-  "ads": [
+  "description": "مدیریت مستقل ۳ جایگاه تبلیغاتی در اپلیکیشن جعبه حافظه (در صورت خالی بودن آرایه یا enabled: false جایگاه مخفی می‌شود)",
+  "slot1_home": [
     {
-      "id": "ad_rasiyat_main",
-      "title": "🌐 فروشگاه دخترانه راسیات",
+      "id": "home_rasiyat_1",
+      "enabled": true,
+      "title": "فروشگاه دخترانه راسیات",
+      "subtitle": "مقنعه دخترونه زیبا و جذاب را اینجا پیدا کنید",
+      "url": "https://rasiyat.ir",
+      "logoType": "rasiyat",
+      "logoUrl": "",
+      "progressPct": 100,
+      "badgeText": "پیشنهاد ویژه",
+      "progressLabel": "۱۰۰٪ رضایت"
+    }
+  ],
+  "slot2_review_bottom": [
+    {
+      "id": "review_rasiyat_1",
+      "enabled": true,
+      "title": "🌐 فروشگاه اینترنتی راسیات",
+      "subtitle": "rasiyat.ir",
+      "url": "https://rasiyat.ir",
+      "eitaaText": "کانال ایتا",
+      "eitaaUrl": "https://eitaa.com/joinchat/3375826287Cb30363d924"
+    }
+  ],
+  "slot3_locked_screen": [
+    {
+      "id": "locked_rasiyat_1",
+      "enabled": true,
+      "title": "🌐 راسیات",
       "subtitle": "rasiyat.ir",
       "url": "https://rasiyat.ir",
       "eitaaText": "کانال ایتا",
