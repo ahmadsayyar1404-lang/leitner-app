@@ -1,0 +1,14 @@
+{
+  "rotateSeconds": 15,
+  "description": "فایل مدیریت تبلیغات پویا در اپلیکیشن جعبه حافظه (قابلیت افزودن چند تبلیغ و چرخش خودکار)",
+  "ads": [
+    {
+      "id": "ad_rasiyat_main",
+      "title": "🌐 فروشگاه اینترنتی راسیات",
+      "subtitle": "rasiyat.ir",
+      "url": "https://rasiyat.ir",
+      "eitaaText": "کانال ایتا",
+      "eitaaUrl": "https://eitaa.com/joinchat/3375826287Cb30363d924"
+    }
+  ]
+}
