@@ -1,6 +1,6 @@
 {
   "defaultPriceToman": 50000,
-  "paymentUrl": "https://cafebazaar.ir/...",
+  "paymentUrl": "https://cafebazaar.ir/",
   "packages": [
     {
       "id": "ar_conv_700",
@@ -12,6 +12,17 @@
       "freeLimit": 100,
       "priceToman": 50000,
       "fileUrl": "lessons/arabic_700.json"
+    },
+    {
+      "id": "pkg_en_70",
+      "name": "انگلیسی کاربردی (۷۰ لغت)",
+      "flag": "🇬🇧",
+      "dir": "ltr",
+      "tts": "en-US",
+      "totalWords": 70,
+      "freeLimit": 40,
+      "priceToman": 50000,
+      "fileUrl": "lessons/english_vocabulary.json"
     }
   ]
 }
